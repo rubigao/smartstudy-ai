@@ -1,19 +1,15 @@
-# SmartStudy AI – MVP 0.1
+# SmartStudy AI – Lớp 5 (MVP 0.2)
 
-Bản MVP web mobile-first cho học sinh lớp 5, gồm Toán và Tiếng Việt.
+## Cập nhật 0.2
+- Danh mục Toán lớp 5 theo các bài học của bộ Kết nối tri thức, chia Tập 1/Học kỳ I và Tập 2/Học kỳ II.
+- Danh mục Tiếng Việt theo các bài đọc/chủ đề trọng tâm trong hai tập, chia học kỳ.
+- Luyện tập ba mức: nhận biết, thông hiểu, vận dụng.
+- Gợi ý học từng bước (bộ hướng dẫn theo kịch bản, chưa kết nối mô hình AI).
+- Ghi nhận lỗi sai trên trình duyệt và gợi ý ôn phần còn yếu.
+- Theo dõi tiến độ trong Góc phụ huynh.
 
-## Chạy thử
-Mở `index.html` bằng Chrome, Safari hoặc trình duyệt điện thoại.
+## Chạy
+Mở `index.html` bằng trình duyệt hoặc triển khai thư mục này lên GitHub Pages.
 
-## Có trong bản này
-- Trang chủ, môn học, danh sách bài luyện tập.
-- Bộ câu hỏi mẫu có phản hồi và giải thích.
-- Theo dõi điểm, lượt luyện tập và độ chính xác.
-- Góc phụ huynh.
-- Lưu tiến độ trên trình duyệt bằng localStorage.
-- Thiết kế responsive cho màn hình điện thoại và desktop.
-
-## Giới hạn cần biết
-- Đây là MVP front-end, chưa có backend, tài khoản, đồng bộ đa thiết bị hay AI hội thoại thực.
-- Nội dung câu hỏi là nội dung mẫu do SmartStudy biên soạn theo các mạch kiến thức lớp 5; chưa phải bản số hóa/đối chiếu đầy đủ từng bài trong SGK Kết nối tri thức.
-- Trước khi phát hành thương mại cần đối chiếu đúng mục lục, phân phối chương trình và năm học; bổ sung quy trình kiểm duyệt chuyên môn, bảo vệ dữ liệu trẻ em, điều khoản và chính sách riêng tư.
+## Lưu ý quan trọng
+Đây vẫn là ứng dụng web tĩnh. Dữ liệu lưu bằng localStorage trên từng thiết bị; chưa có đăng nhập, đồng bộ, backend hoặc AI tạo sinh thực sự. Danh mục là mục lục/chủ đề học tập, không chứa nguyên văn SGK. Các câu hỏi là mẫu SmartStudy biên soạn để minh họa cơ chế luyện tập; cần biên soạn, kiểm định và bổ sung ngân hàng câu hỏi riêng cho từng bài trước khi dùng chính thức.
